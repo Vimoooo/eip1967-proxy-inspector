@@ -83,7 +83,7 @@ def inspect_proxy(address: str):
 
 
 if __name__ == "__main__":
-    target = input(": ").strip()
+    target = input("Contract address: ").strip()
 
     try:
         report = inspect_proxy(target)
