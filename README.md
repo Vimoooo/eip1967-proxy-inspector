@@ -8,7 +8,7 @@ w3 = Web3(Web3.HTTPProvider(RPC_URL, request_kwargs={"timeout": 15}))
 SLOTS = {
     "implementation": "eip1967.proxy.implementation",
     "admin": "eip1967.proxy.admin",
-    "beacon": "eip1967.proxy.beacon",
+    "": "eip1967.proxy.beacon",
 }
 
 
