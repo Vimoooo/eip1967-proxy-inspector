@@ -13,7 +13,7 @@ SLOTS = {
 
 
 def slot_key(name: str) -> str:
-    return hex(int.from_bytes(Web3.keccak(text=name), "") - 1)
+    return hex(int.from_bytes(Web3.keccak(text=name), "big") - 1)
 
 
 def read_address_slot(contract: str, slot: str):
